@@ -1,0 +1,305 @@
+{
+  "raw_rows": 541909,
+  "raw_columns": 8,
+  "raw_column_names": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "raw_duplicate_rows": 5268,
+  "raw_missing_values": {
+    "InvoiceNo": 0,
+    "StockCode": 0,
+    "Description": 1454,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "UnitPrice": 0,
+    "CustomerID": 135080,
+    "Country": 0
+  },
+  "deduplicated_rows": 536641,
+  "cleaned_rows": 524878,
+  "cleaned_columns": 13,
+  "removed_rows": 17031,
+  "date_min": "2010-12-01 08:26:00",
+  "date_max": "2011-12-09 12:50:00",
+  "country_count": 38,
+  "invoice_count": 19960,
+  "product_count": 3922,
+  "known_customer_count": 4338,
+  "total_quantity": 5572420,
+  "total_revenue": 10642110.804,
+  "average_order_value": 533.1718839679359,
+  "median_order_value": 303.3,
+  "invalid_counts": {
+    "cancelled_rows": 9288,
+    "non_positive_quantity_rows": 10624,
+    "non_positive_unit_price_rows": 2517,
+    "missing_invoice_date_rows": 0,
+    "missing_description_rows": 1454,
+    "missing_customer_id_rows": 135080
+  },
+  "dtypes": {
+    "invoice_no": "string",
+    "stock_code": "string",
+    "description": "string",
+    "quantity": "int64",
+    "invoice_date": "datetime64[us]",
+    "unit_price": "float64",
+    "customer_id": "Int64",
+    "country": "string",
+    "is_cancelled": "boolean",
+    "missing_customer_id": "bool",
+    "line_total": "float64",
+    "invoice_month": "str",
+    "invoice_date_only": "str"
+  },
+  "insights": [
+    "Revenue is highly concentrated in United Kingdom: 9,001,744.09, or 84.6% of cleaned sales revenue.",
+    "The strongest month was 2011-11 with revenue of 1,503,866.78 from 2,769 orders.",
+    "The top product by units sold was PAPER CRAFT , LITTLE BIRDIE (80,995 units).",
+    "The highest-value known customer was 14646, generating 280,206.02 across 73 orders.",
+    "Data cleaning removed 17,031 rows, mainly cancellations, duplicates, non-positive quantities/prices, and incomplete product/date records."
+  ],
+  "top_countries": [
+    {
+      "country": "United Kingdom",
+      "line_total": 9001744.094
+    },
+    {
+      "country": "Netherlands",
+      "line_total": 285446.34
+    },
+    {
+      "country": "Eire",
+      "line_total": 283140.52
+    },
+    {
+      "country": "Germany",
+      "line_total": 228678.4
+    },
+    {
+      "country": "France",
+      "line_total": 209625.37
+    },
+    {
+      "country": "Australia",
+      "line_total": 138453.81
+    },
+    {
+      "country": "Spain",
+      "line_total": 61558.56
+    },
+    {
+      "country": "Switzerland",
+      "line_total": 57067.6
+    },
+    {
+      "country": "Belgium",
+      "line_total": 41196.34
+    },
+    {
+      "country": "Sweden",
+      "line_total": 38367.83
+    }
+  ],
+  "monthly_sales": [
+    {
+      "invoice_month": "2010-12",
+      "revenue": 821452.73,
+      "quantity": 358019,
+      "orders": 1559
+    },
+    {
+      "invoice_month": "2011-01",
+      "revenue": 689811.61,
+      "quantity": 387099,
+      "orders": 1086
+    },
+    {
+      "invoice_month": "2011-02",
+      "revenue": 522545.56,
+      "quantity": 282934,
+      "orders": 1100
+    },
+    {
+      "invoice_month": "2011-03",
+      "revenue": 716215.26,
+      "quantity": 376599,
+      "orders": 1454
+    },
+    {
+      "invoice_month": "2011-04",
+      "revenue": 536968.491,
+      "quantity": 307953,
+      "orders": 1246
+    },
+    {
+      "invoice_month": "2011-05",
+      "revenue": 769296.61,
+      "quantity": 395001,
+      "orders": 1681
+    },
+    {
+      "invoice_month": "2011-06",
+      "revenue": 760547.01,
+      "quantity": 388511,
+      "orders": 1533
+    },
+    {
+      "invoice_month": "2011-07",
+      "revenue": 718076.121,
+      "quantity": 399693,
+      "orders": 1475
+    },
+    {
+      "invoice_month": "2011-08",
+      "revenue": 757841.38,
+      "quantity": 421020,
+      "orders": 1361
+    },
+    {
+      "invoice_month": "2011-09",
+      "revenue": 1056435.192,
+      "quantity": 569573,
+      "orders": 1837
+    },
+    {
+      "invoice_month": "2011-10",
+      "revenue": 1151263.73,
+      "quantity": 621029,
+      "orders": 2040
+    },
+    {
+      "invoice_month": "2011-11",
+      "revenue": 1503866.78,
+      "quantity": 751377,
+      "orders": 2769
+    },
+    {
+      "invoice_month": "2011-12",
+      "revenue": 637790.33,
+      "quantity": 313612,
+      "orders": 819
+    }
+  ],
+  "top_products": [
+    {
+      "stock_code": "23843",
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "quantity": 80995,
+      "revenue": 168469.6
+    },
+    {
+      "stock_code": "23166",
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "quantity": 78033,
+      "revenue": 81700.92000000001
+    },
+    {
+      "stock_code": "84077",
+      "description": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+      "quantity": 54951,
+      "revenue": 13814.009999999998
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "quantity": 48371,
+      "revenue": 94159.81
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "quantity": 37580,
+      "revenue": 104284.24
+    },
+    {
+      "stock_code": "22197",
+      "description": "POPCORN HOLDER",
+      "quantity": 36749,
+      "revenue": 34288.67
+    },
+    {
+      "stock_code": "21212",
+      "description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "quantity": 36396,
+      "revenue": 21246.45
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "quantity": 36362,
+      "revenue": 58927.62
+    },
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "quantity": 30739,
+      "revenue": 66870.03
+    },
+    {
+      "stock_code": "22492",
+      "description": "MINI PAINT SET VINTAGE",
+      "quantity": 26633,
+      "revenue": 16937.82
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": 14646,
+      "revenue": 280206.02,
+      "orders": 73
+    },
+    {
+      "customer_id": 18102,
+      "revenue": 259657.3,
+      "orders": 60
+    },
+    {
+      "customer_id": 17450,
+      "revenue": 194390.79,
+      "orders": 46
+    },
+    {
+      "customer_id": 16446,
+      "revenue": 168472.5,
+      "orders": 2
+    },
+    {
+      "customer_id": 14911,
+      "revenue": 143711.17,
+      "orders": 201
+    },
+    {
+      "customer_id": 12415,
+      "revenue": 124914.53,
+      "orders": 21
+    },
+    {
+      "customer_id": 14156,
+      "revenue": 117210.08,
+      "orders": 55
+    },
+    {
+      "customer_id": 17511,
+      "revenue": 91062.38,
+      "orders": 31
+    },
+    {
+      "customer_id": 16029,
+      "revenue": 80850.84,
+      "orders": 63
+    },
+    {
+      "customer_id": 12346,
+      "revenue": 77183.6,
+      "orders": 1
+    }
+  ]
+}
